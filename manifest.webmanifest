@@ -1,0 +1,19 @@
+{
+  "name": "WealthForge AI — فورج الثروة",
+  "short_name": "WealthForge",
+  "description": "Private Dark AMOLED Gold Phone-First Online Income, Omni-Search & Investing Hub",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#000000",
+  "theme_color": "#d4af37",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

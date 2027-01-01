@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="goldCrest" x1="18" y1="18" x2="110" y2="110" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f6d365" />
+      <stop offset="50%" stop-color="#d4af37" />
+      <stop offset="100%" stop-color="#b8860b" />
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="32%" r="60%">
+      <stop offset="0%" stop-color="#d4af37" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="#000000" />
+  <rect width="128" height="128" rx="30" fill="url(#halo)" />
+  <rect x="4" y="4" width="120" height="120" rx="26" stroke="url(#goldCrest)" stroke-opacity="0.65" stroke-width="3" />
+  <path d="M24 88L46 62L62 74L94 38" stroke="url(#goldCrest)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M74 38H94V58" stroke="#f6d365" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="46" cy="62" r="5" fill="#000000" stroke="#f6d365" stroke-width="3.5" />
+  <circle cx="62" cy="74" r="5" fill="#000000" stroke="#d4af37" stroke-width="3.5" />
+  <path d="M30 98H98" stroke="#d4af37" stroke-opacity="0.4" stroke-width="4" stroke-linecap="round" />
+</svg>
